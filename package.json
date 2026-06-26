@@ -1,0 +1,13 @@
+{
+  "name": "ruleta-bni-supernova",
+  "version": "1.0.0",
+  "description": "Ruleta para formar parejas BNI SuperNova",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
